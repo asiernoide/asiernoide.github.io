@@ -85,7 +85,7 @@ h2 {
 h3 {
     font-family: 'IBM Plex Sans', sans-serif;
     font-weight: 600;
-    font-size: 1rem;
+    font-size: 1.0625rem;
     margin: 0 0 4px 0;
 }
 
@@ -295,6 +295,28 @@ h4 {
 
 .card-link:hover {
     border-bottom-color: var(--accent);
+}
+
+/* Card header with project logo before the title */
+.card-header-logo .tag {
+    align-self: center;
+}
+
+.card-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.card-title h3 {
+    margin: 0;
+}
+
+.card-logo {
+    display: block;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
 }
 
 /* TIMELINE */
@@ -542,6 +564,10 @@ footer.container {
 
     .skills span {
         white-space: nowrap;
+    }
+
+    .card-header-logo .tag {
+        align-self: flex-start;
     }
 }
 
