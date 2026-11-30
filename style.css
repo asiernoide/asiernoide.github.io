@@ -297,19 +297,22 @@ h4 {
     border-bottom-color: var(--accent);
 }
 
-/* Card footer with project logo */
-.card-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    gap: 16px;
+/* Card with project logo: text column + logo column */
+.card-with-logo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 24px;
+}
+
+.card-with-logo > .card-header {
+    grid-column: 1 / -1;
 }
 
 .card-logo {
     display: block;
-    width: 44px;
-    height: 44px;
-    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+    align-self: end;
 }
 
 /* TIMELINE */
@@ -557,6 +560,15 @@ footer.container {
 
     .skills span {
         white-space: nowrap;
+    }
+
+    .card-with-logo {
+        column-gap: 16px;
+    }
+
+    .card-logo {
+        width: 44px;
+        height: 44px;
     }
 }
 
