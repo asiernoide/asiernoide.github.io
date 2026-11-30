@@ -297,6 +297,21 @@ h4 {
     border-bottom-color: var(--accent);
 }
 
+/* Card footer with project logo */
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+}
+
+.card-logo {
+    display: block;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+}
+
 /* TIMELINE */
 .timeline {
     position: relative;
