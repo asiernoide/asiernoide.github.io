@@ -166,6 +166,25 @@
 
     <div class="card">
         <div class="card-header">
+            <h3>java-cognitive-refactor</h3>
+            <span class="tag">Master's Thesis</span>
+        </div>
+        <p>
+            Detects Java methods with high cognitive complexity and refactors them automatically with LLMs, keeping only the changes that improve the metrics.
+        </p>
+        <ul>
+            <li>Local AST analyzer (JavaParser) that replicates SonarQube's cognitive complexity rule, matching its values 100% on real projects</li>
+            <li>Deterministic classifier that assigns candidate refactoring techniques from structural metrics</li>
+            <li>LLM refactoring loop on isolated git working copies, scoring each candidate and keeping only those that reduce complexity</li>
+            <li>Batch and parallel execution with retries and resumable runs against any OpenAI-compatible API</li>
+            <li>Every attempt is logged to build a training dataset for ML models that predict the right technique</li>
+        </ul>
+        <p class="stack-note">Stack: Python · Java · JavaParser · LLMs · Git</p>
+        <a class="card-link" href="https://github.com/asiernoide/java-cognitive-refactor" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
             <h3>RAG-Refiner</h3>
             <span class="tag">Bachelor Thesis</span>
         </div>
@@ -290,6 +309,16 @@
                 <span>Streamlit</span>
                 <span>Power BI</span>
                 <span>Retool</span>
+            </div>
+        </div>
+        <div class="skill-group">
+            <h4>AI Agents &amp; Automation</h4>
+            <div class="skills">
+                <span>Claude Code</span>
+                <span>OpenCode</span>
+                <span>Hermes Agent</span>
+                <span>Agent Skills</span>
+                <span>Workflow Automation</span>
             </div>
         </div>
     </div>
