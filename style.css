@@ -297,22 +297,26 @@ h4 {
     border-bottom-color: var(--accent);
 }
 
-/* Card with project logo: text column + logo column */
-.card-with-logo {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    column-gap: 24px;
+/* Card header with project logo before the title */
+.card-header-logo .tag {
+    align-self: center;
 }
 
-.card-with-logo > .card-header {
-    grid-column: 1 / -1;
+.card-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.card-title h3 {
+    margin: 0;
 }
 
 .card-logo {
     display: block;
-    width: 80px;
-    height: 80px;
-    align-self: end;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
 }
 
 /* TIMELINE */
@@ -562,13 +566,8 @@ footer.container {
         white-space: nowrap;
     }
 
-    .card-with-logo {
-        column-gap: 16px;
-    }
-
-    .card-logo {
-        width: 44px;
-        height: 44px;
+    .card-header-logo .tag {
+        align-self: flex-start;
     }
 }
 
